@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Silent Disco Manager</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+    <header class="header">
+        <div>
+            <h1>Silent Disco Manager</h1>
+            <p class="subtitle">Headphone allocation & analytics dashboard</p>
+        </div>
+        <div class="tag">Pune • FC Road Rooftop</div>
+    </header>
+
+    <main>
+        <section class="event-section">
+            <div class="event-card">
+                <h2>Event</h2>
+                <p id="event-name" class="event-title">Loading...</p>
+                <p id="event-theme" class="event-theme"></p>
+                <p id="event-start"></p>
+                <button id="allocate-btn" class="primary-btn">
+                    🎧 Run Allocation
+                </button>
+                <p id="allocate-status" class="status-msg"></p>
+            </div>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <p class="stat-label">Participants</p>
+                    <p id="stat-participants" class="stat-value">-</p>
+                </div>
+                <div class="stat-card">
+                    <p class="stat-label">Avg Battery</p>
+                    <p id="stat-battery" class="stat-value">-</p>
+                </div>
+                <div class="stat-card">
+                    <p class="stat-label">Channels</p>
+                    <p id="stat-channels" class="stat-value">-</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="grid">
+            <div class="panel">
+                <div class="panel-header">
+                    <h3>Customers</h3>
+                    <span id="customer-count" class="pill">0</span>
+                </div>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Age</th>
+                            <th>Genre</th>
+                            <th>Energy</th>
+                        </tr>
+                        </thead>
+                        <tbody id="customer-body">
+                        <!-- filled by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="panel">
+                <div class="panel-header">
+                    <h3>Headphones</h3>
+                    <span id="headphone-count" class="pill">0</span>
+                </div>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                        <tr>
+                            <th>Code</th>
+                            <th>Channel</th>
+                            <th>Battery</th>
+                            <th>Status</th>
+                        </tr>
+                        </thead>
+                        <tbody id="headphone-body">
+                        <!-- filled by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <span>Built by Parth • Silent Disco Concept</span>
+    </footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
